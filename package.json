@@ -1,0 +1,14 @@
+{
+  "name": "resume-projects",
+  "version": "1.0.0",
+  "description": "Set up server using express.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Prathik",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
